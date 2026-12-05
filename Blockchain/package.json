@@ -1,0 +1,29 @@
+{
+  "name": "cryptopay-stellar-rail",
+  "version": "2.0.0",
+  "description": "Stellar asset and payment rail for SendHome",
+  "main": "src/stellarRail.js",
+  "private": true,
+  "scripts": {
+    "test": "jest",
+    "create:keypairs": "node scripts/create-keypairs.js",
+    "setup:usdc": "node scripts/setup-usdc-trustline.js"
+  },
+  "keywords": [
+    "stellar",
+    "payments",
+    "issued-assets"
+  ],
+  "author": "CryptoPay",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^15.0.1",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "overrides": {
+    "axios": "1.15.2"
+  }
+}
